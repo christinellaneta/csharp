@@ -17,7 +17,7 @@
             bool isRunning = true; //1 is true, 0 is false. 1 byte
             Console.WriteLine(name + isRunning);
             //Console.WriteLine(1 == isRunning); (== comparison operator)
-            
+            // cd (filename) - change directory
         }
     }
 }
